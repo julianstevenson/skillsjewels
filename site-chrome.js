@@ -60,7 +60,7 @@
       label: 'Industries',
       items: [
         { name: 'Employment Services', href: 'employment-services.html', desc: 'Turn employment services caseloads into enrolments that count toward Accord targets.' },
-        { name: 'Tertiary Education', href: 'tertiary-education.html', desc: 'Microcredentials designed with industry, assessed by your institution, stacking toward an award.' },
+        { name: 'Tertiary Education', href: 'tertiary-education.html', desc: 'Lifelong learning growth for universities and TAFEs: which products, for whom, on which operating model.' },
         { name: 'Digital', href: 'digital.html', desc: 'Product strategy, teams and operating models for tech businesses that have outgrown founder judgement.' }
       ]
     },
